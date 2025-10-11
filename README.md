@@ -1,3 +1,3 @@
 # Repository-1
 first Repository
-![문제](./images/p3.1.png)
+![문제](./p3.1.png)
